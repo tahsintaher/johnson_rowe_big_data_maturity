@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="outputs/johnson_rowe_banner.jpeg" alt="johnson_rowe" width="100%">
+</p>
+
 # Johnson & Rowe: Analytics Maturity Assessment (Davenport's DELTA Plus)
 
 > Johnson & Rowe has invested heavily in analytics, but is it changing day-to-day decisions? Where does it stand, and what should leadership fix first?
@@ -23,7 +27,11 @@ Johnson & Rowe is a mid-sized New Zealand fashion and lifestyle retailer (40 sto
 | 1. Context mapping | Extracted the facts into a visual map of strengths and pitfalls |
 | 2. Independent scoring | Mapped evidence to the seven DELTA Plus capabilities and scored each stage (1–5) using the published rubric |
 | 3. AI comparison | Ran the same analysis through two generative AI tools (Gemini, Copilot), refined prompts over several rounds, then compared differences against the evidence |
-| 4. Recommendations | Prioritised the three most urgent actions and wrote them as an executive briefing for the CEO |
+| 4. Recommendations | Prioritized the three most urgent actions and wrote them as an executive briefing for the CEO |
+
+<p align="center">
+  <img src="outputs/Johnson_Rowe_Miro_Board.jpeg" alt="Johnson_Rowe_Miro_Board" width="100%">
+</p>
 
 ## 3. Assessment results
 
@@ -42,6 +50,10 @@ Johnson & Rowe is a mid-sized New Zealand fashion and lifestyle retailer (40 sto
 **Where scores differed:**
 - **Data:** Gemini credited the central database, but the 15% duplicates and inconsistent definitions show weak data quality. Copilot agreed after being challenged.
 - **Target:** Both AI tools scored it higher, citing coherent, commercially important metrics. This is the main point of debate, since regional spending ignores those metrics.
+
+<p align="center">
+  <img src="outputs/DELTA_PLUS_Assessment_matrix_Johnson_Rowe.png" alt="DELTA_PLUS_Assessment_matrix" width="100%">
+</p>
 
 ## 4. Recommendations (in order of urgency)
 
