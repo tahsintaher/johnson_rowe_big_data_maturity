@@ -52,7 +52,7 @@ Johnson & Rowe is a mid-sized New Zealand fashion and lifestyle retailer (40 sto
 - **Target:** Both AI tools scored it higher, citing coherent, commercially important metrics. This is the main point of debate, since regional spending ignores those metrics.
 
 <p align="center">
-  <img src="outputs/DELTA_PLUS_Assessment_matrix_Johnson_Rowe.png" alt="DELTA_PLUS_Assessment_matrix" width="100%">
+  <img src="outputs/DELTA_PLUS_Assessment_matrix_Johnson_Rowe.jpeg" alt="DELTA_PLUS_Assessment_matrix" width="100%">
 </p>
 
 ## 4. Recommendations (in order of urgency)
